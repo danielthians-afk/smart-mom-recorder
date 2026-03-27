@@ -1,267 +1,109 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="id">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.4">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #6d6d6d}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #1443ae}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #12737e}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #a20010}
-    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #2e3133}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #2e3133; min-height: 15.0px}
-    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #18191b}
-    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #bb0673}
-    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #4d5055}
-    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #1443ae; background-color: #f6f7f9}
-    span.s1 {font-kerning: none; background-color: #f6f7f9}
-    span.s2 {font-kerning: none; color: #fb0007; background-color: #f6f7f9}
-    span.s3 {font-kerning: none; color: #2a2a2a; background-color: #f6f7f9}
-    span.s4 {font-kerning: none; color: #2e3133; background-color: #f6f7f9}
-    span.s5 {font-kerning: none; color: #12737e; background-color: #f6f7f9}
-    span.s6 {font-kerning: none; color: #a20010; background-color: #f6f7f9}
-    span.s7 {font-kerning: none; color: #1443ae; background-color: #f6f7f9}
-    span.s8 {font-kerning: none}
-    span.s9 {font-kerning: none; color: #bb0673; background-color: #f6f7f9}
-    span.s10 {font-kerning: none; color: #18191b; background-color: #f6f7f9}
-    span.s11 {font-kerning: none; color: #2a2a2a}
-  </style>
+  <meta charset="UTF-8">
+  <title>Smart MoM Recorder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
-<body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s1">html</span><span class="s4"> </span><span class="s5">lang</span><span class="s3">=</span><span class="s6">"id"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s7">meta</span><span class="s4"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s6">"UTF-8"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s7">meta</span><span class="s4"> </span><span class="s5">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s4"> </span><span class="s5">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s7">title</span><span class="s3">&gt;</span><span class="s1">Smart MoM Recorder</span><span class="s3">&lt;/</span><span class="s7">title</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s7">script</span><span class="s4"> </span><span class="s5">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s7">script</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s7">script</span><span class="s4"> </span><span class="s5">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/lucide@latest"</span><span class="s3">&gt;&lt;/</span><span class="s7">script</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s7">script</span><span class="s4"> </span><span class="s5">src</span><span class="s3">=</span><span class="s1">"https://cdn.jsdelivr.net/npm/marked/marked.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s7">script</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s3">&lt;</span><span class="s7">body</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"bg-slate-100 text-slate-800 font-sans p-4 md:p-8 min-h-screen"</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">  </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"max-w-7xl mx-auto"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s7">header</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"mb-8 text-center md:text-left flex flex-col md:flex-row items-center gap-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"file-text"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"text-indigo-600 w-12 h-12"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s7">h1</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900"</span><span class="s3">&gt;</span><span class="s4">Smart MoM Recorder</span><span class="s3">&lt;/</span><span class="s7">h1</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s7">p</span><span class="s1"> </span><span class="s5">class</span><span class="s3">=</span><span class="s6">"text-slate-500 mt-1"</span><span class="s3">&gt;</span><span class="s1">Rekam rapat langsung dari perangkat Anda (Aman tanpa Iframe).</span><span class="s3">&lt;/</span><span class="s7">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">header</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"alert-box"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"hidden mb-6 p-4 border-l-4 flex items-center rounded shadow-sm transition-all"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"alert-icon"</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"alert-circle"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-5 h-5 mr-3 flex-shrink-0"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;</span><span class="s7">p</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"alert-text"</span><span class="s3">&gt;&lt;/</span><span class="s7">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"grid grid-cols-1 lg:grid-cols-2 gap-8"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"flex flex-col gap-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"bg-white rounded-2xl shadow-sm border border-slate-200 flex flex-col h-[500px]"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"p-5 border-b border-slate-100 bg-slate-50 flex justify-between items-center"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">h2</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"font-semibold text-slate-800 flex items-center gap-2"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s1"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s6">"mic"</span><span class="s1"> </span><span class="s5">class</span><span class="s3">=</span><span class="s6">"w-5 h-5 text-slate-500"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span><span class="s1"> Transkrip Langsung</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s7">h2</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">span</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"recording-badge"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"hidden items-center gap-2 text-xs font-medium text-red-600 bg-red-50 px-3 py-1 rounded-full animate-pulse"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">span</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-2 h-2 bg-red-600 rounded-full"</span><span class="s3">&gt;&lt;/</span><span class="s7">span</span><span class="s3">&gt;</span><span class="s4">Merekam...</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s7">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">          </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"flex-1 p-5 overflow-y-auto"</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"transcript-container"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"empty-state-mic"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"h-full flex flex-col items-center justify-center text-slate-400"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"mic"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-12 h-12 mb-3 opacity-20"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">p</span><span class="s3">&gt;</span><span class="s1">Tekan tombol rekam untuk mulai mendengarkan.</span><span class="s3">&lt;/</span><span class="s7">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">p</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"text-slate-700 leading-relaxed whitespace-pre-wrap"</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">span</span><span class="s1"> </span><span class="s5">id</span><span class="s3">=</span><span class="s6">"final-text"</span><span class="s3">&gt;&lt;/</span><span class="s7">span</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">span</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"interim-text"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"text-slate-400 italic"</span><span class="s3">&gt;&lt;/</span><span class="s7">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s7">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"p-4 bg-slate-50 border-t flex gap-3"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">button</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"btn-record"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-medium bg-indigo-600 text-white hover:bg-indigo-700 transition-all"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"mic"</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"btn-record-icon"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-5 h-5"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">span</span><span class="s1"> </span><span class="s5">id</span><span class="s3">=</span><span class="s6">"btn-record-text"</span><span class="s3">&gt;</span><span class="s1">Mulai Rekaman</span><span class="s3">&lt;/</span><span class="s7">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s7">button</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">button</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"btn-clear"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"px-4 py-3 rounded-xl bg-white border hover:bg-slate-100 transition-colors"</span><span class="s4"> </span><span class="s5">title</span><span class="s3">=</span><span class="s1">"Hapus Transkrip"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">              </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"refresh-ccw"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-5 h-5 text-slate-600"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s7">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s7">button</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"btn-generate"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-full py-4 px-6 rounded-2xl font-bold text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:opacity-90 transition-all disabled:opacity-60 flex justify-center gap-3"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"wand-2"</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"generate-icon"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-6 h-6"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">span</span><span class="s1"> </span><span class="s5">id</span><span class="s3">=</span><span class="s6">"generate-text"</span><span class="s3">&gt;</span><span class="s1">Buat Minutes of Meeting (AI)</span><span class="s3">&lt;/</span><span class="s7">span</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s7">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"bg-white rounded-2xl shadow-sm border border-slate-200 flex flex-col h-[580px] lg:h-auto"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"p-5 border-b border-slate-100 bg-slate-50 flex justify-between items-center"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">h2</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"font-semibold text-slate-800 flex items-center gap-2"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"file-check-2"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-5 h-5 text-indigo-500"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span><span class="s4"> Hasil MoM</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;/</span><span class="s7">h2</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"flex gap-2"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">button</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"btn-copy"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"p-2 text-slate-500 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg"</span><span class="s3">&gt;&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"copy"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-5 h-5"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;&lt;/</span><span class="s7">button</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">button</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"btn-download"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"p-2 text-slate-500 hover:text-green-600 hover:bg-green-50 rounded-lg"</span><span class="s3">&gt;&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"download"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-5 h-5"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;&lt;/</span><span class="s7">button</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"flex-1 p-6 overflow-y-auto bg-white"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"mom-result"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"prose prose-slate max-w-none hidden"</span><span class="s3">&gt;&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;</span><span class="s7">div</span><span class="s4"> </span><span class="s5">id</span><span class="s3">=</span><span class="s1">"empty-state-mom"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"h-full flex flex-col items-center justify-center text-slate-400"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">i</span><span class="s4"> </span><span class="s5">data-lucide</span><span class="s3">=</span><span class="s1">"wand-2"</span><span class="s4"> </span><span class="s5">class</span><span class="s3">=</span><span class="s1">"w-16 h-16 mb-4 opacity-20"</span><span class="s3">&gt;&lt;/</span><span class="s7">i</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s7">p</span><span class="s1"> </span><span class="s5">class</span><span class="s3">=</span><span class="s6">"text-center max-w-sm"</span><span class="s3">&gt;</span><span class="s1">Hasil akan muncul di sini.</span><span class="s3">&lt;/</span><span class="s7">p</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s7">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;/</span><span class="s1">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;</span><span class="s1">script</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">lucide</span><span class="s4">.</span><span class="s1">createIcons</span><span class="s4">();</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">let</span><span class="s4"> </span><span class="s1">isRecording</span><span class="s4"> = </span><span class="s7">false</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">let</span><span class="s4"> </span><span class="s1">finalTranscriptText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">let</span><span class="s4"> </span><span class="s1">interimTranscriptText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">let</span><span class="s4"> </span><span class="s1">momRawText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">let</span><span class="s4"> </span><span class="s1">recognition</span><span class="s4">;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">elFinalText</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'final-text'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">elInterimText</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'interim-text'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">elTranscriptContainer</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'transcript-container'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">elEmptyStateMic</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'empty-state-mic'</span><span class="s4">);</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">btnRecord</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'btn-record'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">btnRecordIcon</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'btn-record-icon'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">btnRecordText</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'btn-record-text'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">badgeRecording</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'recording-badge'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">btnGenerate</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'btn-generate'</span><span class="s4">);</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">const</span><span class="s4"> </span><span class="s9">SpeechRecognition</span><span class="s4"> = </span><span class="s1">window</span><span class="s4">.</span><span class="s9">SpeechRecognition</span><span class="s4"> || </span><span class="s1">window</span><span class="s4">.</span><span class="s1">webkitSpeechRecognition</span><span class="s4">;</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s7">if</span><span class="s4"> (!</span><span class="s1">SpeechRecognition</span><span class="s4">) {</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s10">alert</span><span class="s4">(</span><span class="s1">'Gunakan Google Chrome / Edge untuk fitur suara.'</span><span class="s4">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>} </span><span class="s7">else</span><span class="s1"> {</span></p>
-<p class="p8"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s10">recognition</span><span class="s4"> = </span><span class="s7">new</span><span class="s4"> </span><span class="s1">SpeechRecognition</span><span class="s4">();</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">recognition</span><span class="s4">.</span><span class="s1">continuous</span><span class="s4"> = </span><span class="s7">true</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">recognition</span><span class="s4">.</span><span class="s1">interimResults</span><span class="s4"> = </span><span class="s7">true</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">recognition</span><span class="s4">.</span><span class="s1">lang</span><span class="s4"> = </span><span class="s6">'id-ID'</span><span class="s4">;</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">recognition</span><span class="s4">.</span><span class="s1">onresult</span><span class="s4"> = (</span><span class="s1">event</span><span class="s4">) =&gt; {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s7">let</span><span class="s4"> </span><span class="s1">currentInterim</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">let</span><span class="s1"> </span><span class="s10">newFinal</span><span class="s1"> = </span><span class="s6">''</span><span class="s1">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s7">for</span><span class="s4"> (</span><span class="s7">let</span><span class="s4"> </span><span class="s1">i</span><span class="s4"> = </span><span class="s1">event</span><span class="s4">.</span><span class="s1">resultIndex</span><span class="s4">; </span><span class="s1">i</span><span class="s4"> &lt; </span><span class="s1">event</span><span class="s4">.</span><span class="s1">results</span><span class="s4">.</span><span class="s1">length</span><span class="s4">; ++</span><span class="s1">i</span><span class="s4">) {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s7">if</span><span class="s4"> (</span><span class="s1">event</span><span class="s4">.</span><span class="s1">results</span><span class="s4">[</span><span class="s1">i</span><span class="s4">].</span><span class="s1">isFinal</span><span class="s4">) </span><span class="s1">newFinal</span><span class="s4"> += </span><span class="s1">event</span><span class="s4">.</span><span class="s1">results</span><span class="s4">[</span><span class="s1">i</span><span class="s4">][</span><span class="s5">0</span><span class="s4">].</span><span class="s1">transcript</span><span class="s4"> + </span><span class="s6">' '</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s7">else</span><span class="s4"> </span><span class="s1">currentInterim</span><span class="s4"> += </span><span class="s1">event</span><span class="s4">.</span><span class="s1">results</span><span class="s4">[</span><span class="s1">i</span><span class="s4">][</span><span class="s5">0</span><span class="s4">].</span><span class="s1">transcript</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s7">if</span><span class="s4"> (</span><span class="s1">newFinal</span><span class="s4">) </span><span class="s1">finalTranscriptText</span><span class="s4"> += </span><span class="s1">newFinal</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">interimTranscriptText</span><span class="s4"> = </span><span class="s1">currentInterim</span><span class="s4">;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elFinalText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s1">finalTranscriptText</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elInterimText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s1">interimTranscriptText</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elEmptyStateMic</span><span class="s4">.</span><span class="s1">classList</span><span class="s4">.</span><span class="s1">add</span><span class="s4">(</span><span class="s6">'hidden'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elTranscriptContainer</span><span class="s4">.</span><span class="s1">scrollTop</span><span class="s4"> = </span><span class="s1">elTranscriptContainer</span><span class="s4">.</span><span class="s1">scrollHeight</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">btnGenerate</span><span class="s4">.</span><span class="s1">disabled</span><span class="s4"> = </span><span class="s1">finalTranscriptText</span><span class="s4">.</span><span class="s1">trim</span><span class="s4">() === </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>};</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s10">recognition</span><span class="s1">.</span><span class="s10">onend</span><span class="s1"> = () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">if</span><span class="s1"> (</span><span class="s10">isRecording</span><span class="s1">) </span><span class="s7">try</span><span class="s1"> { </span><span class="s10">recognition</span><span class="s1">.</span><span class="s10">start</span><span class="s1">(); } </span><span class="s7">catch</span><span class="s1"> (</span><span class="s10">e</span><span class="s1">) {}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>};</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">btnRecord</span><span class="s4">.</span><span class="s1">addEventListener</span><span class="s4">(</span><span class="s6">'click'</span><span class="s4">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s7">if</span><span class="s1"> (</span><span class="s10">isRecording</span><span class="s1">) {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s10">isRecording</span><span class="s1"> = </span><span class="s7">false</span><span class="s1">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">recognition</span><span class="s4">.</span><span class="s1">stop</span><span class="s4">();</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s7">if</span><span class="s4"> (</span><span class="s1">interimTranscriptText</span><span class="s4">) </span><span class="s1">finalTranscriptText</span><span class="s4"> += </span><span class="s1">interimTranscriptText</span><span class="s4"> + </span><span class="s6">' '</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">interimTranscriptText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elInterimText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elFinalText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s1">finalTranscriptText</span><span class="s4">;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s10">btnRecord</span><span class="s4">.</span><span class="s10">className</span><span class="s4"> = </span><span class="s1">"flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-medium bg-indigo-600 text-white hover:bg-indigo-700 transition-all"</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">btnRecordIcon</span><span class="s4">.</span><span class="s1">setAttribute</span><span class="s4">(</span><span class="s6">'data-lucide'</span><span class="s4">, </span><span class="s6">'mic'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">btnRecordText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s6">'Mulai Rekaman'</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">badgeRecording</span><span class="s4">.</span><span class="s1">style</span><span class="s4">.</span><span class="s1">display</span><span class="s4"> = </span><span class="s6">'none'</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">lucide</span><span class="s4">.</span><span class="s1">createIcons</span><span class="s4">();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>} </span><span class="s7">else</span><span class="s1"> {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">interimTranscriptText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">recognition</span><span class="s4">.</span><span class="s1">start</span><span class="s4">();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s10">isRecording</span><span class="s1"> = </span><span class="s7">true</span><span class="s1">;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s10">btnRecord</span><span class="s4">.</span><span class="s10">className</span><span class="s4"> = </span><span class="s1">"flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-medium bg-red-50 text-red-600 hover:bg-red-100 border border-red-200 transition-all"</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">btnRecordIcon</span><span class="s4">.</span><span class="s1">setAttribute</span><span class="s4">(</span><span class="s6">'data-lucide'</span><span class="s4">, </span><span class="s6">'square'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">btnRecordText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s6">'Hentikan Rekaman'</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">badgeRecording</span><span class="s4">.</span><span class="s1">style</span><span class="s4">.</span><span class="s1">display</span><span class="s4"> = </span><span class="s6">'flex'</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">lucide</span><span class="s4">.</span><span class="s1">createIcons</span><span class="s4">();</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'btn-clear'</span><span class="s4">).</span><span class="s1">addEventListener</span><span class="s4">(</span><span class="s6">'click'</span><span class="s4">, () =&gt; {</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">if</span><span class="s4"> (</span><span class="s10">confirm</span><span class="s4">(</span><span class="s1">'Hapus transkrip?'</span><span class="s4">)) {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">finalTranscriptText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">; </span><span class="s1">interimTranscriptText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elFinalText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">; </span><span class="s1">elInterimText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s6">''</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">elEmptyStateMic</span><span class="s4">.</span><span class="s1">classList</span><span class="s4">.</span><span class="s1">remove</span><span class="s4">(</span><span class="s6">'hidden'</span><span class="s4">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">btnGenerate</span><span class="s4">.</span><span class="s1">addEventListener</span><span class="s4">(</span><span class="s6">'click'</span><span class="s4">, </span><span class="s7">async</span><span class="s4"> () =&gt; {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">if</span><span class="s4"> (</span><span class="s1">finalTranscriptText</span><span class="s4">.</span><span class="s1">trim</span><span class="s4">() === </span><span class="s6">''</span><span class="s4">) </span><span class="s7">return</span><span class="s4">;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">      </span></span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">generateIcon</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'generate-icon'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">generateText</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'generate-text'</span><span class="s4">);</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">      </span></span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">btnGenerate</span><span class="s4">.</span><span class="s1">disabled</span><span class="s4"> = </span><span class="s7">true</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">generateIcon</span><span class="s4">.</span><span class="s1">setAttribute</span><span class="s4">(</span><span class="s6">'data-lucide'</span><span class="s4">, </span><span class="s6">'loader-2'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">generateIcon</span><span class="s4">.</span><span class="s1">classList</span><span class="s4">.</span><span class="s1">add</span><span class="s4">(</span><span class="s6">'animate-spin'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">generateText</span><span class="s4">.</span><span class="s1">innerText</span><span class="s4"> = </span><span class="s6">'Menyusun MoM...'</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">lucide</span><span class="s4">.</span><span class="s1">createIcons</span><span class="s4">();</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p9"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">// =========== MASUKKAN URL GOOGLE APPS SCRIPT ANDA DI SINI ===========</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">const</span><span class="s4"> </span><span class="s9">GAS_WEB_APP_URL</span><span class="s4"> = </span><span class="s1">"https://script.google.com/macros/s/AKfycbyFEK9zkUfeDsD1CQiK7bfAVasOFk_ndnRykx0qITj92UrRF-bpC3dmUyF4YQ5mhO8I/exec"</span><span class="s4">;<span class="Apple-converted-space"> </span></span></p>
-<p class="p9"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">// ====================================================================</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s7">try</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">const</span><span class="s1"> </span><span class="s10">response</span><span class="s1"> = </span><span class="s7">await</span><span class="s1"> </span><span class="s10">fetch</span><span class="s1">(</span><span class="s9">GAS_WEB_APP_URL</span><span class="s1">, {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s10">method</span><span class="s1">: </span><span class="s6">"POST"</span><span class="s1">,</span></p>
-<p class="p9"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s10">body</span><span class="s4">: </span><span class="s9">JSON</span><span class="s4">.</span><span class="s10">stringify</span><span class="s4">({ </span><span class="s10">transcript</span><span class="s4">: </span><span class="s10">finalTranscriptText</span><span class="s4"> }) </span><span class="s1">// Menghilangkan header untuk bypass CORS preflight</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>});</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">result</span><span class="s4"> = </span><span class="s7">await</span><span class="s4"> </span><span class="s1">response</span><span class="s4">.</span><span class="s1">json</span><span class="s4">();</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">if</span><span class="s1"> (</span><span class="s10">result</span><span class="s1">.</span><span class="s10">success</span><span class="s1">) {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s1">momRawText</span><span class="s4"> = </span><span class="s1">result</span><span class="s4">.</span><span class="s1">text</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'mom-result'</span><span class="s4">).</span><span class="s1">innerHTML</span><span class="s4"> = </span><span class="s1">marked</span><span class="s4">.</span><span class="s1">parse</span><span class="s4">(</span><span class="s1">result</span><span class="s4">.</span><span class="s1">text</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'empty-state-mom'</span><span class="s4">).</span><span class="s1">classList</span><span class="s4">.</span><span class="s1">add</span><span class="s4">(</span><span class="s6">'hidden'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">          </span></span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'mom-result'</span><span class="s4">).</span><span class="s1">classList</span><span class="s4">.</span><span class="s1">remove</span><span class="s4">(</span><span class="s6">'hidden'</span><span class="s4">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>} </span><span class="s7">else</span><span class="s1"> {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">          </span></span><span class="s10">alert</span><span class="s1">(</span><span class="s6">'Error AI: '</span><span class="s1"> + </span><span class="s10">result</span><span class="s1">.</span><span class="s10">error</span><span class="s1">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>} </span><span class="s7">catch</span><span class="s1"> (</span><span class="s10">err</span><span class="s1">) {</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s10">alert</span><span class="s4">(</span><span class="s1">'Gagal terhubung ke Apps Script: '</span><span class="s4"> + </span><span class="s10">err</span><span class="s4">.</span><span class="s10">message</span><span class="s4">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>} </span><span class="s7">finally</span><span class="s1"> {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">generateIcon</span><span class="s4">.</span><span class="s1">setAttribute</span><span class="s4">(</span><span class="s6">'data-lucide'</span><span class="s4">, </span><span class="s6">'wand-2'</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">generateIcon</span><span class="s4">.</span><span class="s1">classList</span><span class="s4">.</span><span class="s1">remove</span><span class="s4">(</span><span class="s6">'animate-spin'</span><span class="s4">);</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s10">generateText</span><span class="s4">.</span><span class="s10">innerText</span><span class="s4"> = </span><span class="s1">'Buat Minutes of Meeting (AI)'</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">lucide</span><span class="s4">.</span><span class="s1">createIcons</span><span class="s4">();</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">btnGenerate</span><span class="s4">.</span><span class="s1">disabled</span><span class="s4"> = </span><span class="s7">false</span><span class="s4">;</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'btn-copy'</span><span class="s4">).</span><span class="s1">addEventListener</span><span class="s4">(</span><span class="s6">'click'</span><span class="s4">, () =&gt; {</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">if</span><span class="s4"> (</span><span class="s1">momRawText</span><span class="s4">) </span><span class="s1">navigator</span><span class="s4">.</span><span class="s1">clipboard</span><span class="s4">.</span><span class="s1">writeText</span><span class="s4">(</span><span class="s1">momRawText</span><span class="s4">).</span><span class="s1">then</span><span class="s4">(() =&gt; </span><span class="s1">alert</span><span class="s4">(</span><span class="s6">'Tersalin!'</span><span class="s4">));</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
-<p class="p6"><span class="s8"></span><br></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s1">document</span><span class="s4">.</span><span class="s1">getElementById</span><span class="s4">(</span><span class="s6">'btn-download'</span><span class="s4">).</span><span class="s1">addEventListener</span><span class="s4">(</span><span class="s6">'click'</span><span class="s4">, () =&gt; {</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">      </span></span><span class="s7">if</span><span class="s1"> (!</span><span class="s10">momRawText</span><span class="s1">) </span><span class="s7">return</span><span class="s1">;</span></p>
-<p class="p4"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">const</span><span class="s4"> </span><span class="s10">blob</span><span class="s4"> = </span><span class="s7">new</span><span class="s4"> </span><span class="s9">Blob</span><span class="s4">([</span><span class="s10">momRawText</span><span class="s4">], { </span><span class="s10">type</span><span class="s4">: </span><span class="s1">'text/plain;charset=utf-8'</span><span class="s4"> });</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">url</span><span class="s4"> = </span><span class="s9">URL</span><span class="s4">.</span><span class="s1">createObjectURL</span><span class="s4">(</span><span class="s1">blob</span><span class="s4">);</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s7">const</span><span class="s4"> </span><span class="s1">link</span><span class="s4"> = </span><span class="s1">document</span><span class="s4">.</span><span class="s1">createElement</span><span class="s4">(</span><span class="s6">'a'</span><span class="s4">); </span><span class="s1">link</span><span class="s4">.</span><span class="s1">href</span><span class="s4"> = </span><span class="s1">url</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">link</span><span class="s4">.</span><span class="s1">download</span><span class="s4"> = </span><span class="s6">`MoM_</span><span class="s4">${</span><span class="s7">new</span><span class="s4"> </span><span class="s9">Date</span><span class="s4">().</span><span class="s1">toISOString</span><span class="s4">().</span><span class="s1">split</span><span class="s4">(</span><span class="s6">'T'</span><span class="s4">)[</span><span class="s5">0</span><span class="s4">]}</span><span class="s6">.txt`</span><span class="s4">;</span></p>
-<p class="p7"><span class="s4"><span class="Apple-converted-space">      </span></span><span class="s1">link</span><span class="s4">.</span><span class="s1">click</span><span class="s4">(); </span><span class="s9">URL</span><span class="s4">.</span><span class="s1">revokeObjectURL</span><span class="s4">(</span><span class="s1">url</span><span class="s4">);</span></p>
-<p class="p5"><span class="s1"><span class="Apple-converted-space">    </span>});</span></p>
-<p class="p2"><span class="s4"><span class="Apple-converted-space">  </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
-<p class="p10"><span class="s11">&lt;/</span><span class="s8">html</span><span class="s11">&gt;</span></p>
+<body class="bg-slate-100 text-slate-800 font-sans p-8">
+  <div class="max-w-7xl mx-auto">
+    <h1 class="text-4xl font-extrabold text-slate-900 mb-8 flex items-center gap-3">
+      <i data-lucide="file-text" class="text-indigo-600"></i> Smart MoM
+    </h1>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="bg-white rounded-2xl shadow border border-slate-200 flex flex-col h-[500px]">
+        <div class="p-4 border-b bg-slate-50 flex justify-between items-center">
+          <h2 class="font-semibold flex items-center gap-2"><i data-lucide="mic"></i> Transkrip</h2>
+          <span id="badge" class="hidden text-xs font-bold text-red-600 animate-pulse">Merekam...</span>
+        </div>
+        <div class="flex-1 p-5 overflow-y-auto" id="container">
+          <p class="text-slate-700 whitespace-pre-wrap"><span id="final"></span><span id="interim" class="text-slate-400 italic"></span></p>
+        </div>
+        <div class="p-4 border-t flex gap-3">
+          <button id="btn-rec" class="flex-1 py-3 rounded-xl font-bold bg-indigo-600 text-white hover:bg-indigo-700 flex justify-center items-center gap-2">
+            <i data-lucide="mic" id="icon-rec"></i> <span id="text-rec">Mulai Rekaman</span>
+          </button>
+          <button id="btn-clear" class="px-4 rounded-xl border hover:bg-slate-100"><i data-lucide="refresh-ccw"></i></button>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-4">
+        <button id="btn-gen" disabled class="w-full py-4 rounded-2xl font-bold text-white bg-slate-800 hover:bg-slate-900 disabled:opacity-50 flex justify-center items-center gap-2">
+          <i data-lucide="wand-2" id="icon-gen"></i> <span id="text-gen">Buat Minutes of Meeting</span>
+        </button>
+        <div class="bg-white rounded-2xl shadow border flex-1 p-6 overflow-y-auto">
+          <div id="mom-result" class="prose max-w-none hidden"></div>
+          <p id="empty" class="text-slate-400 text-center mt-10">Hasil akan muncul di sini.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+    let isRec = false, fTxt = '', iTxt = '', rec;
+    const btnRec = document.getElementById('btn-rec'), btnGen = document.getElementById('btn-gen');
+
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (SR) {
+      rec = new SR(); rec.continuous = true; rec.interimResults = true; rec.lang = 'id-ID';
+      rec.onresult = e => {
+        let tempF = '', tempI = '';
+        for (let i = e.resultIndex; i < e.results.length; ++i) {
+          if (e.results[i].isFinal) tempF += e.results[i][0].transcript + ' ';
+          else tempI += e.results[i][0].transcript;
+        }
+        fTxt += tempF; iTxt = tempI;
+        document.getElementById('final').innerText = fTxt;
+        document.getElementById('interim').innerText = iTxt;
+        document.getElementById('container').scrollTop = 9999;
+        btnGen.disabled = fTxt.trim() === '';
+      };
+      rec.onend = () => { if(isRec) try{rec.start()}catch(e){} };
+    }
+
+    btnRec.onclick = () => {
+      if(isRec) {
+        isRec = false; rec.stop();
+        if(iTxt) { fTxt += iTxt + ' '; iTxt = ''; }
+        document.getElementById('final').innerText = fTxt;
+        document.getElementById('interim').innerText = '';
+        btnRec.className = "flex-1 py-3 rounded-xl font-bold bg-indigo-600 text-white flex justify-center items-center gap-2";
+        document.getElementById('icon-rec').setAttribute('data-lucide', 'mic'); document.getElementById('text-rec').innerText = 'Mulai Rekaman';
+        document.getElementById('badge').classList.add('hidden'); lucide.createIcons();
+      } else {
+        isRec = true; rec.start();
+        btnRec.className = "flex-1 py-3 rounded-xl font-bold bg-red-50 text-red-600 border border-red-200 flex justify-center items-center gap-2";
+        document.getElementById('icon-rec').setAttribute('data-lucide', 'square'); document.getElementById('text-rec').innerText = 'Hentikan Rekaman';
+        document.getElementById('badge').classList.remove('hidden'); lucide.createIcons();
+      }
+    };
+
+    document.getElementById('btn-clear').onclick = () => { fTxt=''; iTxt=''; document.getElementById('final').innerText=''; btnGen.disabled=true; };
+
+    btnGen.onclick = async () => {
+      btnGen.disabled = true; document.getElementById('text-gen').innerText = 'Menyusun MoM...';
+      
+      // =================================================================================
+      // MASUKKAN URL GOOGLE APPS SCRIPT ANDA DI BAWAH INI (Di antara tanda kutip)
+      const URL_GAS = "MASUKKAN_URL_WEB_APP_DI_SINI";
+      // =================================================================================
+
+      try {
+        const res = await fetch(URL_GAS, { method: "POST", body: JSON.stringify({ transcript: fTxt }) });
+        const data = await res.json();
+        if(data.success) {
+          document.getElementById('mom-result').innerHTML = marked.parse(data.text);
+          document.getElementById('empty').classList.add('hidden');
+          document.getElementById('mom-result').classList.remove('hidden');
+        } else alert('Error: ' + data.error);
+      } catch(e) { alert('Gagal memanggil AI. Pastikan URL benar.'); }
+      
+      document.getElementById('text-gen').innerText = 'Buat Minutes of Meeting'; btnGen.disabled = false;
+    };
+  </script>
 </body>
 </html>
